@@ -58,7 +58,7 @@ The forecast request uses the selected city's coordinates and requests current, 
 
 ## Deployment
 
-Production URL: **Add the deployed application URL here after deployment.**
+Production URL: https://101568492-comp3123-labtest2.vercel.app
 
 The app can be deployed by importing this GitHub repository into Vercel. Vercel should detect Vite automatically. Use `npm run build` as the build command and `dist` as the output directory if those values are requested.
 
